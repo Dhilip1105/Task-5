@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div>
+        <h2>🌤️ SkyCast</h2>
+        <p>Live Weather Dashboard</p>
+    </div>
+    <span>DevOps Internship · Task 5</span>
+</header>
+
+<main>
+
+    <section class="search-section">
+        <h1>Weather Overview</h1>
+        <p>Explore current weather and upcoming forecasts.</p>
+
+        <form id="search-form">
+            <input
+                type="search"
+                id="city-input"
+                placeholder="Search city..."
+                aria-label="City name"
+                required
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        <select id="location-results"
+                aria-label="Select matching location"
+                hidden>
+        </select>
+
+        <p id="message" role="status"></p>
+    </section>
+
+    <section class="weather-hero">
+
+        <div>
+            <h2 id="city-name">Coimbatore, India</h2>
+            <p id="current-date">Loading weather...</p>
+
+            <div class="temperature">
+                <span id="temperature">--</span>°C
+            </div>
+
+            <h3 id="condition">Loading...</h3>
+            <p>Feels like <span id="feels-like">--</span>°C</p>
+        </div>
+
+        <div class="weather-icon" id="weather-icon">🌤️</div>
+
+    </section>
+
+    <section class="metrics">
+
+        <div class="card">
+            <span>💧 Humidity</span>
+            <h2 id="humidity">--%</h2>
+        </div>
+
+        <div class="card">
+            <span>💨 Wind Speed</span>
+            <h2 id="wind">-- km/h</h2>
+        </div>
+
+        <div class="card">
+            <span>🌧️ Rain Probability Today</span>
+            <h2 id="rain">--%</h2>
+        </div>
+
+        <div class="card">
+            <span>🌡️ Today's Temperature</span>
+            <h2 id="high-low">--</h2>
+        </div>
+
+    </section>
+
+    <section class="forecast-panel">
+        <h2>7-Day Weather Forecast</h2>
+        <div id="forecast" class="forecast-grid"></div>
+    </section>
+
+    <p class="updated">
+        Weather data time: <span id="updated">--</span>
+    </p>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
